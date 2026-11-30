@@ -625,6 +625,89 @@ const CUSTOM_PROPERTY_REQUIREMENTS = {
           </ul>
         </section>
     `
+  },
+  'prop-gorostiaga-20-de-junio': {
+    priceFormatted: '$ 1.300.000 / mes',
+    renderBody: () => `
+        <!-- SECCIÓN 1: CONDICIONES DEL CONTRATO -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">📑</div>
+            <h2 class="req-card-title">1. Condiciones de Locación</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Destino:</strong> Vivienda permanente.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Duración del contrato:</strong> 2 años.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Precio mensual:</strong> $1.300.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>ACTUALIZACIÓN DEL ALQUILER:</strong> Actualización semestral mediante índice IPC, contemplando un mínimo del 12 %, según las condiciones contractuales acordadas.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 2: REQUISITOS DE INGRESO -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">💰</div>
+            <h2 class="req-card-title">2. Requisitos Económicos de Ingreso</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Primer mes de alquiler:</strong> $1.300.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Depósito en garantía:</strong> $1.300.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Honorarios inmobiliarios:</strong> $1.300.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Gastos administrativos adicionales:</strong> Si correspondieran.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>TOTAL DE INGRESO:</strong> $3.900.000 más gastos administrativos, si los hubiese.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 3: GARANTÍAS ACEPTADAS -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">🛡️</div>
+            <h2 class="req-card-title">3. Garantías Aceptadas</h2>
+          </div>
+          <p style="color: #d4d4d4; font-size: 14px; margin-bottom: 16px;">Presentar una de las siguientes opciones:</p>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Recibos de sueldo:</strong> Tres recibos de sueldo que, en conjunto, superen el valor mensual del alquiler.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Garantía propietaria.</strong></div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Seguro de caución.</strong></div>
+            </li>
+          </ul>
+        </section>
+    `
   }
 };
 
