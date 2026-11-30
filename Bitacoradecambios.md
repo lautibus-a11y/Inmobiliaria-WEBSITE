@@ -1,8 +1,8 @@
 # Bitácora de Cambios - Inmobiliaria Website (Ivana Molina Bienes Raíces)
 
-**Última actualización:** 27 de noviembre de 2026  
+**Última actualización:** 30 de noviembre de 2026  
 **Rama:** `main`  
-**Estado actual del catálogo:** **33 propiedades activas**
+**Estado actual del catálogo:** **34 propiedades activas**
 
 ---
 
@@ -168,6 +168,7 @@
 ---
 
 ## 🆕 3. Altas Recientes Incorporadas al Catálogo
+- **Casa de Campo con Pileta – Gorostiaga** (`prop-gorostiaga-20-de-junio`): Alquiler permanente **$ 1.300.000 / mes** (Av. José B. Gorostiaga, 20 de Junio). Lote 5.000 m², piscina tanque australiano 6 m, 3 dormitorios, hogar a leña, 13 fotografías.
 - **Casa Quinta en Venta – Del Porvenir 4354** (`prop-del-porvenir-4354`): USD 95.000 de contado (Pontevedra, Merlo). Lote 374 m², pileta corazón, 4 dormitorios.
 - **Casa Quinta en Venta – L. Páez** (`prop-l-paez-20-de-junio`): USD 50.000 (20 de Junio). Lote 377 m², 2 dormitorios, 21 fotografías.
 - **Terreno + Casa a Terminar en Cañuelas** (`prop-terreno-canuelas-585m2`): USD 50.000 (Cañuelas). Lote 585 m², 120 m² cubiertos.
