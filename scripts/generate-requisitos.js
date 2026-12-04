@@ -708,6 +708,88 @@ const CUSTOM_PROPERTY_REQUIREMENTS = {
           </ul>
         </section>
     `
+  },
+  'prop-local-av-otero-2294': {
+    priceFormatted: '$ 700.000 / mes',
+    renderBody: () => `
+        <!-- SECCIÓN 1: CONDICIONES DE CONTRATACIÓN -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">🏪</div>
+            <h2 class="req-card-title">1. Condiciones de Contratación</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Destino:</strong> Exclusivamente comercial / profesional.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Valor mensual:</strong> $700.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Plazo del contrato:</strong> 24 meses (2 años).</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Actualización:</strong> Cuatrimestral por Índice de Precios al Consumidor (IPC), con un incremento mínimo del 10%.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 2: REQUISITOS ECONÓMICOS DE INGRESO -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">💰</div>
+            <h2 class="req-card-title">2. Requisitos de Ingreso</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Mes de adelanto:</strong> $700.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Mes de depósito en garantía:</strong> $700.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Honorarios inmobiliarios.</strong></div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Informes y certificación:</strong> Informes crediticios/registrales y certificación de firmas en escribanía.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Seguros obligatorios:</strong> Seguro contra incendios y responsabilidad civil.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 3: GARANTÍAS ACEPTADAS -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">🛡️</div>
+            <h2 class="req-card-title">3. Garantías Aceptadas (A elección)</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Garantía propietaria.</strong></div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Seguro de caución.</strong></div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>3 recibos de sueldo</strong> que dupliquen como mínimo el valor del alquiler.</div>
+            </li>
+          </ul>
+        </section>
+    `
   }
 };
 
