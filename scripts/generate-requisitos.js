@@ -790,6 +790,120 @@ const CUSTOM_PROPERTY_REQUIREMENTS = {
           </ul>
         </section>
     `
+  },
+  'prop-depto-canning-center': {
+    priceFormatted: '$ 1.300.000 / mes',
+    renderBody: () => `
+        <!-- SECCIÓN 1: CONDICIONES DE CONTRATACIÓN -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">📑</div>
+            <h2 class="req-card-title">1. Condiciones de Contratación</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Destino:</strong> Vivienda única, unifamiliar y de ocupación permanente.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Plazo:</strong> 12 meses.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Actualización:</strong> Trimestral por índice IPC (INDEC) con un piso mínimo obligatorio del 10%.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Gastos mensuales a cargo del inquilino:</strong> Expensas comunes ordinarias, energía eléctrica (EDESUR), gas, Tasas Generales Municipales y el 5% mensual de honorarios de administración inmobiliaria. (El impuesto inmobiliario ARBA queda a cargo de la parte propietaria).</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 2: MONTOS PARA INGRESAR -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">💰</div>
+            <h2 class="req-card-title">2. Montos para Ingresar (3 meses)</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>1 mes de alquiler por adelantado.</strong></div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>1 mes de depósito en garantía.</strong></div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>1 mes de honorarios profesionales inmobiliarios.</strong></div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 3: GARANTÍAS ACEPTADAS -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">🛡️</div>
+            <h2 class="req-card-title">3. Garantías Aceptadas (A elección del interesado)</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Opción 1 – Garantía Propietaria:</strong> Título de propiedad inmueble (sujeto a aprobación) + informes de dominio e inhibición vigentes.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Opción 2 – Seguro de Caución:</strong> Póliza de compañía aseguradora de primera línea aceptada por la parte locadora (cubriendo alquileres, expensas, servicios y eventual desalojo).</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 4: DOCUMENTACIÓN, INFORMES Y GASTOS DE FIRMA -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">📄</div>
+            <h2 class="req-card-title">4. Documentación, Informes y Gastos de Firma</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Identidad e ingresos:</strong> DNI y constancia de CUIL/CUIT del locatario (y del garante en caso de garantía propietaria) + demostración de ingresos comprobables (recibos de sueldo o certificación contable).</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Antecedentes:</strong> Certificación de Antecedentes Penales del locatario.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Informes comerciales y registrales:</strong> Informes crediticios/financieros del solicitante y del garante, más los informes de dominio e inhibición correspondientes en caso de presentar garantía propietaria (gastos a cargo del interesado).</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Certificación:</strong> Certificación de firmas ante escribanía.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 5: SEGUROS Y NORMAS DEL CONSORCIO -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">🏢</div>
+            <h2 class="req-card-title">5. Seguros y Normas del Consorcio</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Seguros obligatorios:</strong> Contratación obligatoria de seguro contra incendio y responsabilidad civil/daños a terceros endosado a favor de la propietaria durante toda la vigencia del contrato.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Normas del complejo:</strong> Registro de identidad/rostro y patente vehicular ante la administración del complejo y prohibición de efectuar perforaciones en paredes o aberturas.</div>
+            </li>
+          </ul>
+        </section>
+    `
   }
 };
 
