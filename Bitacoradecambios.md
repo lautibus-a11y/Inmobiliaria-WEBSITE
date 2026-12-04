@@ -1,8 +1,8 @@
 # Bitácora de Cambios - Inmobiliaria Website (Ivana Molina Bienes Raíces)
 
-**Última actualización:** 30 de noviembre de 2026  
+**Última actualización:** 4 de diciembre de 2026  
 **Rama:** `main`  
-**Estado actual del catálogo:** **34 propiedades activas**
+**Estado actual del catálogo:** **35 propiedades activas**
 
 ---
 
@@ -168,6 +168,7 @@
 ---
 
 ## 🆕 3. Altas Recientes Incorporadas al Catálogo
+- **Depto 2 Ambientes Amoblado – Canning Center** (`prop-depto-canning-center`): Alquiler **$ 1.300.000 / mes** (Canning Center, Canning). Totalmente amoblado, cochera y baulera, piscina climatizada, seguridad permanente, 7 fotografías.
 - **Casa de Campo con Pileta – Gorostiaga** (`prop-gorostiaga-20-de-junio`): Alquiler permanente **$ 1.300.000 / mes** (Av. José B. Gorostiaga, 20 de Junio). Lote 5.000 m², piscina tanque australiano 6 m, 3 dormitorios, hogar a leña, 13 fotografías.
 - **Casa Quinta en Venta – Del Porvenir 4354** (`prop-del-porvenir-4354`): USD 95.000 de contado (Pontevedra, Merlo). Lote 374 m², pileta corazón, 4 dormitorios.
 - **Casa Quinta en Venta – L. Páez** (`prop-l-paez-20-de-junio`): USD 50.000 (20 de Junio). Lote 377 m², 2 dormitorios, 21 fotografías.
