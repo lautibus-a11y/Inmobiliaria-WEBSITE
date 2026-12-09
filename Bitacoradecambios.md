@@ -1,13 +1,19 @@
 # Bitácora de Cambios - Inmobiliaria Website (Ivana Molina Bienes Raíces)
 
-**Última actualización:** 4 de diciembre de 2026  
+**Última actualización:** 9 de diciembre de 2026  
 **Rama:** `main`  
-**Estado actual del catálogo:** **36 propiedades activas**
+**Estado actual del catálogo:** **35 propiedades activas**
 
 ---
 
 ## 📋 1. Propiedades Dadas de Baja (Actualmente Fuera de la Web)
 *Todas las carpetas con sus fotografías originales se encuentran resguardadas y preservadas en el proyecto por si se decide volver a publicarlas.*
+
+0. **Galpón comercial en Pontevedra** (`prop-galpon-pontevedra`)
+   - **Operación / Categoría:** Alquiler | Locales
+   - **Precio:** $ 2.500.000 / mes
+   - **Ubicación:** Balladares 4388, esquina Valparaíso, Pontevedra, Merlo
+   - **Detalle de baja:** Dada de baja del catálogo web el 9/12/2026. Carpeta intacta con sus fotos en `public/alquiler/locales/Galpon-Pontevedra/`.
 
 1. **Juan Casacuberta – Terrenos de 546 m² c/u** (`prop-6`)
    - **Operación / Categoría:** Venta | Terrenos
