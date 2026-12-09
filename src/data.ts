@@ -739,8 +739,8 @@ export const properties: Property[] = [
   {
     id: 'prop-copahue-depto',
     transactionType: 'venta',
-    title: 'La Rosalía - Departamento Independiente',
-    subtitle: 'Departamento de 2 habitaciones en Lote Propio',
+    title: 'Casa Quinta La Rosalía',
+    subtitle: 'Casa Quinta de 2 habitaciones en Lote Propio',
     price: 'USD 75.000',
     priceNumeric: 75000,
     location: '20 de Junio, La Matanza',
@@ -774,7 +774,7 @@ export const properties: Property[] = [
       '/venta/casas-quinta/departamento-independiente-la-rosalia/wm_WhatsApp Image 2026-09-23 at 16.22.59.webp',
       '/venta/casas-quinta/departamento-independiente-la-rosalia/wm_WhatsApp Image 2026-09-23 at 16.23.00.webp'
     ],
-    description: '¡OPORTUNIDAD EN 20 DE JUNIO, LA MATANZA!\n\nPresentamos este departamento independiente ubicado en una tranquila zona de 20 de Junio, La Matanza, con ingreso totalmente independiente por calle Copahue.\n\nLa propiedad se encuentra emplazada sobre un lote de aproximadamente **900 m²**, con **24 metros de frente por 37,5 metros de largo**, ofreciendo amplios espacios exteriores y gran potencial.\n\n### DEPARTAMENTO\n\nCuenta con una superficie cubierta de **41 m²**, distribuidos en un ambiente funcional y luminoso con:\n\n• 2 dormitorios\n• Cocina, comedor y living integrados\n• Baño\n• Ingreso totalmente independiente\n• Piscina de fibra de vidrio propia\n• Perforación de agua\n• Medidor de luz individual\n\nActualmente, la propiedad se encuentra alquilada, representando una alternativa interesante tanto para vivienda como para inversión.\n\n### FICHA TÉCNICA\n\n• Ubicación: Copahue esq. Manuel Rico, 20 de Junio, La Matanza\n• Superficie del terreno: 900 m² aprox.\n• Frente: 24 m\n• Largo: 37,5 m\n• Superficie cubierta: 41 m²\n• 2 dormitorios\n• Piscina de fibra de vidrio\n• Servicios independientes\n• Entrada independiente por calle Copahue\n\nIVANA MOLINA & ASOCIADOS BIENES RAÍCES\nMAT. 1048 – CDMDLM',
+    description: '¡OPORTUNIDAD EN 20 DE JUNIO, LA MATANZA!\n\nPresentamos esta casa quinta independiente ubicada en una tranquila zona de 20 de Junio, La Matanza, con ingreso totalmente independiente por calle Copahue.\n\nLa propiedad se encuentra emplazada sobre un lote de aproximadamente **900 m²**, con **24 metros de frente por 37,5 metros de largo**, ofreciendo amplios espacios exteriores y gran potencial.\n\n### CASA QUINTA\n\nCuenta con una superficie cubierta de **41 m²**, distribuidos en un ambiente funcional y luminoso con:\n\n• 2 dormitorios\n• Cocina, comedor y living integrados\n• Baño\n• Ingreso totalmente independiente\n• Piscina de fibra de vidrio propia\n• Perforación de agua\n• Medidor de luz individual\n\nActualmente, la propiedad se encuentra disponible para alquilar, representando una alternativa interesante tanto para vivienda como para inversión.\n\n### FICHA TÉCNICA\n\n• Ubicación: Copahue esq. Manuel Rico, 20 de Junio, La Matanza\n• Superficie del terreno: 900 m² aprox.\n• Frente: 24 m\n• Largo: 37,5 m\n• Superficie cubierta: 41 m²\n• 2 dormitorios\n• Piscina de fibra de vidrio\n• Servicios independientes\n• Entrada independiente por calle Copahue\n\nIVANA MOLINA & ASOCIADOS BIENES RAÍCES\nMAT. 1048 – CDMDLM',
     beds: 2,
     baths: 1,
     area: '900 m²',
