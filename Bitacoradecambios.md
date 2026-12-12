@@ -1,8 +1,8 @@
 # Bitácora de Cambios - Inmobiliaria Website (Ivana Molina Bienes Raíces)
 
-**Última actualización:** 9 de diciembre de 2026  
+**Última actualización:** 12 de diciembre de 2026  
 **Rama:** `main`  
-**Estado actual del catálogo:** **35 propiedades activas**
+**Estado actual del catálogo:** **36 propiedades activas**
 
 ---
 
@@ -174,6 +174,7 @@
 ---
 
 ## 🆕 3. Altas Recientes Incorporadas al Catálogo
+- **Local Comercial a Estrenar – De los Franceses 4391** (`prop-local-de-los-franceses-4391`): Alquiler **$ 550.000 / mes** (Pontevedra, Merlo). Local a estrenar de 32 m² (4 x 8 m), planta libre y 1 baño completo, contrato 2 años, 13 fotografías.
 - **Local Comercial – Av. Otero 2294** (`prop-local-av-otero-2294`): Alquiler **$ 700.000 / mes** (Pontevedra, Merlo). Salón 5 x 7 m aprox., depósito y baño, contrato 24 meses, 11 fotografías.
 - **Depto 2 Ambientes Amoblado – Canning Center** (`prop-depto-canning-center`): Alquiler **$ 1.300.000 / mes** (Canning Center, Canning). Totalmente amoblado, cochera y baulera, piscina climatizada, seguridad permanente, 7 fotografías.
 - **Casa de Campo con Pileta – Gorostiaga** (`prop-gorostiaga-20-de-junio`): Alquiler permanente **$ 1.300.000 / mes** (Av. José B. Gorostiaga, 20 de Junio). Lote 5.000 m², piscina tanque australiano 6 m, 3 dormitorios, hogar a leña, 13 fotografías.

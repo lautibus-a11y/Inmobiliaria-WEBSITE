@@ -904,6 +904,80 @@ const CUSTOM_PROPERTY_REQUIREMENTS = {
           </ul>
         </section>
     `
+  },
+  'prop-local-de-los-franceses-4391': {
+    priceFormatted: '$ 550.000 / mes',
+    renderBody: () => `
+        <!-- SECCIÓN 1: CONDICIONES -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">🏪</div>
+            <h2 class="req-card-title">1. Condiciones de Contratación</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Plazo:</strong> Contrato por dos (2) años.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Rubro:</strong> Informar el rubro.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Valor mensual:</strong> $550.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Aumento:</strong> Cuatrimestral regido por IPC con un mínimo del 10%.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 2: REQUISITOS ECONÓMICOS -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">💰</div>
+            <h2 class="req-card-title">2. Requisitos de Ingreso</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Mes de ingreso:</strong> $550.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Mes de depósito:</strong> $550.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Mes de honorarios inmobiliarios:</strong> $550.000.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 3: GARANTÍAS ACEPTADAS -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">🛡️</div>
+            <h2 class="req-card-title">3. Garantías Aceptadas (A elección)</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>3 recibos de sueldo</strong> que dupliquen mínimamente el valor del alquiler (pedido de informes crediticios a cargo del inquilino).</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Garantía propietaria:</strong> Si es vivienda familiar, queda a cargo del inquilino el gasto del acta notarial de la inembargabilidad e inejecutabilidad de la vivienda (Ley N° 15.638).</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Seguro de Caución.</strong></div>
+            </li>
+          </ul>
+        </section>
+    `
   }
 };
 
