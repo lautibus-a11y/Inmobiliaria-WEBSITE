@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 
@@ -78,8 +79,10 @@ for (const item of items) {
     generatedCount++;
   }
 
-  totalThumbBytes += fs.statSync(thumbPath).size;
-  manifest[item.id] = `/thumbs/${thumbName}`;
+  const thumbBuffer = fs.readFileSync(thumbPath);
+  totalThumbBytes += thumbBuffer.length;
+  const thumbHash = crypto.createHash('md5').update(thumbBuffer).digest('hex').slice(0, 8);
+  manifest[item.id] = `/thumbs/${thumbName}?v=${thumbHash}`;
 }
 
 // Clean orphaned thumbnails
