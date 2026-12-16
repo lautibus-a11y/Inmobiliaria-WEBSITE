@@ -2,7 +2,7 @@
 
 **Última actualización:** 16 de diciembre de 2026  
 **Rama:** `main`  
-**Estado actual del catálogo:** **38 propiedades activas**
+**Estado actual del catálogo:** **39 propiedades activas**
 
 ---
 
@@ -174,6 +174,7 @@
 ---
 
 ## 🆕 3. Altas Recientes Incorporadas al Catálogo
+- **Terreno en Venta – De Valparaíso** (`prop-terreno-de-valparaiso-pontevedra`): Venta **USD 20.000** (Pontevedra, Merlo). Lote regular de 330 m² (11,03 x 31 m), e/ Av. Otero y Muñiz, 9 fotografías.
 - **Casa en Alquiler – De la Amistad** (`prop-de-la-amistad-pontevedra`): Alquiler **$ 1.000.000 / mes** (Pontevedra, Merlo). 3 dormitorios, patio trasero, monoambiente al fondo, cochera techada, contrato 24 meses, 18 fotografías.
 - **Casa en Esquina – De los Españoles y Tacuarí** (`prop-de-los-espanoles-y-tacuari`): Venta **USD 110.000** (Pontevedra Centro, Merlo). Lote 245 m², 145 m² cubiertos, 2 dormitorios, 3 baños + antebaño, cochera para 2 vehículos, 35 fotografías.
 - **Local Comercial a Estrenar – De los Franceses 4391** (`prop-local-de-los-franceses-4391`): Alquiler **$ 550.000 / mes** (Pontevedra, Merlo). Local a estrenar de 32 m² (4 x 8 m), planta libre y 1 baño completo, contrato 2 años, 13 fotografías.
