@@ -1730,7 +1730,6 @@ export const properties: Property[] = [
       '/alquiler/casas-quintas/de-la-amistad-pontevedra/wm_limpia_16_16.jpg',
       '/alquiler/casas-quintas/de-la-amistad-pontevedra/wm_limpia_17_17.jpg',
       '/alquiler/casas-quintas/de-la-amistad-pontevedra/wm_limpia_18_18.jpg',
-      '/alquiler/casas-quintas/de-la-amistad-pontevedra/wm_limpia_19_19.jpg',
     ],
     description: 'Propiedad en alquiler ubicada sobre la calle De la Amistad, entre Del Perú y De la Virgen, en la localidad de Pontevedra.\n\nLa vivienda cuenta con un amplio living comedor integrado a la cocina, generando un espacio principal cómodo y funcional. Dispone de tres dormitorios (uno de ellos pensado originalmente como estudio, pero con dimensiones y características totalmente adaptables como tercera habitación), un baño completo, sector de lavadero independiente y espacio techado para guardar un vehículo.\n\nAdemás, dispone de un patio trasero y un cuarto de guardado (tipo departamento monoambiente) en el fondo.\n\nValor del alquiler mensual: $1.000.000.\n\nIVANA MOLINA & ASOC. BIENES RAÍCES\nMAT 1048 – CDMDLM',
     beds: 3,
