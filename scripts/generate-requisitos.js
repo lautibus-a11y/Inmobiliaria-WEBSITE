@@ -978,6 +978,98 @@ const CUSTOM_PROPERTY_REQUIREMENTS = {
           </ul>
         </section>
     `
+  },
+  'prop-de-la-amistad-pontevedra': {
+    priceFormatted: '$ 1.000.000 / mes',
+    renderBody: () => `
+        <!-- SECCIÓN 1: CONDICIONES -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">📑</div>
+            <h2 class="req-card-title">1. Condiciones de Contratación</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Valor del alquiler mensual:</strong> $1.000.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Plazo:</strong> 24 meses (2 años).</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Actualización:</strong> Indexación cuatrimestral regida por IPC con un piso mínimo del 10%.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 2: MONTOS INICIALES -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">💰</div>
+            <h2 class="req-card-title">2. Montos Iniciales para el Ingreso</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Mes de alquiler por adelantado:</strong> $1.000.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Mes de depósito en garantía:</strong> $1.000.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Mes de honorarios inmobiliarios:</strong> $1.000.000.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Gastos administrativos:</strong> + gastos administrativos de pedidos de informes.</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 3: GARANTÍAS ACEPTADAS -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">🛡️</div>
+            <h2 class="req-card-title">3. Garantía (Presentar una de estas tres opciones)</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>3 recibos de sueldo</strong> que dupliquen como mínimo el valor del alquiler ($2.000.000 o más cada uno).</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Seguro de caución.</strong></div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Garantía propietaria.</strong></div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN 4: REQUISITOS ADICIONALES -->
+        <section class="req-card">
+          <div class="req-card-header">
+            <div class="req-card-icon">📋</div>
+            <h2 class="req-card-title">4. Requisitos Adicionales</h2>
+          </div>
+          <ul class="req-list">
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Seguro contra incendios:</strong> Vigente sobre la propiedad al momento de la firma.</div>
+            </li>
+            <li class="req-list-item">
+              <div class="req-list-item-bullet"></div>
+              <div><strong>Impuestos y servicios:</strong> Uno de los impuestos de la propiedad queda a cargo del locatario (junto con los servicios que consuma).</div>
+            </li>
+          </ul>
+        </section>
+    `
   }
 };
 
