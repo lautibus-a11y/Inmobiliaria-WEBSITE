@@ -2,12 +2,18 @@
 
 **Última actualización:** 22 de diciembre de 2026  
 **Rama:** `main`  
-**Estado actual del catálogo:** **39 propiedades activas**
+**Estado actual del catálogo:** **38 propiedades activas**
 
 ---
 
 ## 📋 1. Propiedades Dadas de Baja (Actualmente Fuera de la Web)
 *Todas las carpetas con sus fotografías originales se encuentran resguardadas y preservadas en el proyecto por si se decide volver a publicarlas.*
+
+0. **Casa en Alquiler – De la Amistad** (`prop-de-la-amistad-pontevedra`)
+   - **Operación / Categoría:** Alquiler | Casas
+   - **Precio:** $ 1.000.000 / mes
+   - **Ubicación:** De la Amistad e/ Del Perú y De la Virgen, Pontevedra, Merlo
+   - **Detalle de baja:** Dada de baja del catálogo web el 22/12/2026. Carpeta intacta con sus 18 fotos en `public/alquiler/casas-quintas/de-la-amistad-pontevedra/`.
 
 0. **Ejército de los Andes** (`prop-ejercito-de-los-andes`)
    - **Operación / Categoría:** Venta | Casas Quinta
