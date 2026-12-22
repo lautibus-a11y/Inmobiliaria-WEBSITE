@@ -1,13 +1,19 @@
 # Bitácora de Cambios - Inmobiliaria Website (Ivana Molina Bienes Raíces)
 
-**Última actualización:** 17 de diciembre de 2026  
+**Última actualización:** 22 de diciembre de 2026  
 **Rama:** `main`  
-**Estado actual del catálogo:** **40 propiedades activas**
+**Estado actual del catálogo:** **39 propiedades activas**
 
 ---
 
 ## 📋 1. Propiedades Dadas de Baja (Actualmente Fuera de la Web)
 *Todas las carpetas con sus fotografías originales se encuentran resguardadas y preservadas en el proyecto por si se decide volver a publicarlas.*
+
+0. **Ejército de los Andes** (`prop-ejercito-de-los-andes`)
+   - **Operación / Categoría:** Venta | Casas Quinta
+   - **Precio:** USD 160.000
+   - **Ubicación:** Ejército de los Andes e/ 33 Orientales y Carhué, 20 de Junio, La Matanza
+   - **Detalle de baja:** Dada de baja del catálogo web el 22/12/2026. Carpeta intacta con sus 13 fotos en `public/venta/casas-quinta/Ejercito-de-los-andes/`.
 
 0. **Galpón comercial en Pontevedra** (`prop-galpon-pontevedra`)
    - **Operación / Categoría:** Alquiler | Locales
