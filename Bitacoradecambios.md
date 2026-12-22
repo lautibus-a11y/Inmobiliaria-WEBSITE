@@ -191,6 +191,7 @@
 ---
 
 ## 💲 4. Modificaciones Comerciales y de Precios Recientes
+- **Casa Quinta con Parque de 1.500 m² y Piscina – Manuel Castro 775** (`prop-manuel-castro-775`): Marcada con etiqueta **RESERVADA** (`status: 'reservada'`).
 - **Ejército de los Andes** (`prop-ejercito-de-los-andes`): Pasada de Alquiler ($ 1.000.000 / mes) a **Venta** por **USD 160.000**. Fotos movidas a carpeta de venta, ficha de 120 m² cubiertos, 2 dormitorios, 2 baños (quincho con baño y guardado).
 - **Urien – 2.695 m²** (`prop-urien-2695m2`): Precio actualizado de ~~USD 100.000~~ a **USD 120.000**.
 - **Departamento 2 Ambientes en Río de Janeiro 3450** (`prop-depto-rio-de-janeiro`): Alquiler actualizado de ~~$ 400.000~~ a **$ 380.000 / mes** (ingreso inicial actualizado a $ 1.140.000).

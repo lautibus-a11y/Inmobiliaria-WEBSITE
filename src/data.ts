@@ -1127,6 +1127,7 @@ export const properties: Property[] = [
     coordinates: { x: 59, y: 39 },
     isFeatured: false,
     isMostWanted: true,
+    status: 'reservada',
   },
   {
     id: 'prop-marcos-paz-durero-290',
