@@ -1197,6 +1197,7 @@ export const properties: Property[] = [
     coordinates: { x: 26, y: 72 },
     isFeatured: false,
     isMostWanted: false,
+    status: 'reservada',
   },
   {
     id: 'prop-urien-2695m2',
